@@ -1,7 +1,7 @@
 ---
 title:      "Ingress NGINX"
 quadrant:   platform
-ring:       hold
+ring:       adopt
 tags:       [PLATFORM-ENGINEERING, ORCHESTRATOR]
 featured:   true
 ---
